@@ -1,0 +1,21 @@
+/*reset básico para remover margens padrão do navegador*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;/* mantem o tamanha mais previsivel */
+}
+
+/*estilo geral da página */
+body{
+    font-family: Arial,sans-serif;
+    background-color: bisque;
+}
+
+/* Container pricipal usando GRID*/
+    .container{
+        display: grid;/*Ativa o css Grid*/
+        grid-template-columns:1fr 2fr 1fr;/*Define 3 colunas esquerda, centro e direita*/
+        grid-template-rows: auto;/*Define linhas autómaticas*/
+        gap: 10px;/* Espaçamento entre os elementos*/
+        padding: 10px;
+}
